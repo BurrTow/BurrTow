@@ -1,12 +1,33 @@
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=BurrTow&theme=react&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=BurrTow&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BurrTow&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<h1 align="center">Hi, I'm Burr 👋</h1> <h3 align="center">IT student building toward network engineering & cybersecurity</h3> <p align="center"> <a href="https://roberto-sebastian.vercel.app"><img src="https://img.shields.io/badge/Portfolio-roberto--sebastian.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> </p>
+About me:
+4th-year BS Information Technology student at Ateneo de Davao University, Davao City, PH
+Heading into network engineering, with my sights on security operations and, long term, security leadership
+DevOps engineer at SAMAHAN Systems Development, where I build CI/CD pipelines that test before they deploy
+Studying for the CCNA (ITN ✅, SRWE and ENSA in progress) with Packet Tracer labs and Jeremy's IT Lab
+Daily-driving CachyOS + Hyprland next to Windows, because breaking my own setup is how I learn
+Featured projects
+Project	What it is	Stack
+Gastok	Capstone project: a voice-first expense tracker for Filipino college students. Speak in English, Tagalog or Bisaya, check the draft, save.	Flutter · Whisper · GPT-4o-mini · Google Sheets API
+subnetctl · live	IPv4/IPv6 subnet calculator. The real work is the CI/CD pipeline: lint → test → build on every push, deploy gated to main.	Vanilla JS · Vite · Vitest · GitHub Actions · GitHub Pages
+Portfolio	My personal site, with a UI modeled on the Persona 3 Reload menu system	React · TypeScript · Tailwind · Framer Motion · Vercel
+Chelsy's Burger POS	POS and inventory system for a local burger business	AppSheet · Google Workspace
+Network labs	Packet Tracer builds, including a 3-tier fintech network with VLANs, STP, OSPF, DHCP relay, NAT/PAT and ACLs	Cisco IOS · Packet Tracer
+Tech I work with:
 
----
-[![](https://visitcount.itsvg.in/api?id=BurrTow&icon=0&color=0)](https://visitcount.itsvg.in)
+Networking & Security<br> Show Image Show Image Show Image
+
+DevOps & Infrastructure<br> Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+
+Development<br> Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+
+Certifications & learning path
+Lean Six Sigma White Belt & Yellow Belt (2026)
+CCNA, in progress
+Cisco CyberOps Associate, in progress
+Next up: CompTIA Security+ → CySA+
+GitHub stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=sheleek1n&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheleek1n&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"> </p>
+<p align="center"><i>Currently: finishing my capstone revisions, labbing for the CCNA, and probably tweaking my Hyprland config.</i></p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
