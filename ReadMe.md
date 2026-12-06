@@ -1,33 +1,15 @@
+# 💫 About Me:
+4th-year BS Information Technology student at Ateneo de Davao University, Davao City, PH<br>Heading into network engineering, with my sights on security operations and, long term, security leadership<br>DevOps engineer at SAMAHAN Systems Development, where I build CI/CD pipelines that test before they deploy<br>Studying for the CCNA (ITN ✅, SRWE and ENSA in progress) with Packet Tracer labs and Jeremy's IT Lab<br>Daily-driving CachyOS + Hyprland next to Windows, because breaking my own setup is how I learn
 
-<h1 align="center">Hi, I'm Burr 👋</h1> <h3 align="center">IT student building toward network engineering & cybersecurity</h3> <p align="center"> <a href="https://roberto-sebastian.vercel.app"><img src="https://img.shields.io/badge/Portfolio-roberto--sebastian.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> </p>
-About me:
-4th-year BS Information Technology student at Ateneo de Davao University, Davao City, PH
-Heading into network engineering, with my sights on security operations and, long term, security leadership
-DevOps engineer at SAMAHAN Systems Development, where I build CI/CD pipelines that test before they deploy
-Studying for the CCNA (ITN ✅, SRWE and ENSA in progress) with Packet Tracer labs and Jeremy's IT Lab
-Daily-driving CachyOS + Hyprland next to Windows, because breaking my own setup is how I learn
-Featured projects
-Project	What it is	Stack
-Gastok	Capstone project: a voice-first expense tracker for Filipino college students. Speak in English, Tagalog or Bisaya, check the draft, save.	Flutter · Whisper · GPT-4o-mini · Google Sheets API
-subnetctl · live	IPv4/IPv6 subnet calculator. The real work is the CI/CD pipeline: lint → test → build on every push, deploy gated to main.	Vanilla JS · Vite · Vitest · GitHub Actions · GitHub Pages
-Portfolio	My personal site, with a UI modeled on the Persona 3 Reload menu system	React · TypeScript · Tailwind · Framer Motion · Vercel
-Chelsy's Burger POS	POS and inventory system for a local burger business	AppSheet · Google Workspace
-Network labs	Packet Tracer builds, including a 3-tier fintech network with VLANs, STP, OSPF, DHCP relay, NAT/PAT and ACLs	Cisco IOS · Packet Tracer
-Tech I work with:
 
-Networking & Security<br> Show Image Show Image Show Image
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=BurrTow&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=BurrTow&theme=blue_navy&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=BurrTow&theme=blue_navy&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
-DevOps & Infrastructure<br> Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-
-Development<br> Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-
-Certifications & learning path
-Lean Six Sigma White Belt & Yellow Belt (2026)
-CCNA, in progress
-Cisco CyberOps Associate, in progress
-Next up: CompTIA Security+ → CySA+
-GitHub stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=sheleek1n&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheleek1n&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"> </p>
-<p align="center"><i>Currently: finishing my capstone revisions, labbing for the CCNA, and probably tweaking my Hyprland config.</i></p>
+---
+[![](https://komarev.com/ghpvc/?username=BurrTow&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
